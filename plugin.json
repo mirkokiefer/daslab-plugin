@@ -1,0 +1,32 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "daslab",
+  "version": "1.0.0",
+  "description": "Connect your agent to Daslab worlds and scenes over MCP: shared live tables, custom UI views, durable schedules, signed human-in-the-loop approvals, and 1,400+ integrations.",
+  "author": {
+    "name": "Daslab",
+    "url": "https://daslab.run"
+  },
+  "homepage": "https://daslab.run",
+  "repository": "https://github.com/mirkokiefer/daslab-plugin",
+  "license": "MIT",
+  "keywords": [
+    "daslab",
+    "mcp",
+    "multiplayer",
+    "approvals",
+    "tables",
+    "workflows",
+    "cellscript",
+    "enterprise"
+  ],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "daslab": {
+          "trust": "untrusted"
+        }
+      }
+    }
+  }
+}
